@@ -1,16 +1,3 @@
-"""FASTAPI SERVER - replaces app.py (Streamlit) and mcp_server.py (MCP).
-
-USER -> POST /api/sessions (upload) -> POST .../plan -> HUMAN APPROVAL (React)
-     -> POST .../run (execute -> validate -> re-clean -> insights -> report
-                      -> dashboard -> Power BI kit) -> GET .../result + downloads
-
-Run (dev):   python -m uvicorn server:app --reload --port 8000
-Run (prod):  build the frontend (npm run build) and the same command serves it at /
-Docs:        http://localhost:8000/docs
-
-The API key is never stored: send it per request in the X-Anthropic-Key header
-(or set ANTHROPIC_API_KEY on the server). No key = rule-based agents (offline).
-"""
 
 import json
 import os
