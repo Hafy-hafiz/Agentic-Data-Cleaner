@@ -1,4 +1,4 @@
-# 🧹 Agentic CSV Cleaner
+# 🧹 Agentic Data Cleaner
 
 **An AI-assisted data-cleaning tool where a team of agents proposes the fixes and you stay in control.**
 
